@@ -101,7 +101,7 @@ export const SetupScreen: React.FC<SetupScreenProps> = ({
       <div className="chalk-panel w-full max-w-5xl p-5 md:p-8 flex flex-col gap-5 max-h-[92vh] overflow-y-auto">
         {/* Header */}
         <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b border-dashed border-white/20 pb-4">
-          <div className="flex items-center gap-4">
+          <div className="flex items-center gap-4 w-full flex-1 min-w-0">
             <div>
               <RubberDuckIcon shape={1} colorId="lemon" size={64} />
             </div>
@@ -110,12 +110,10 @@ export const SetupScreen: React.FC<SetupScreenProps> = ({
                 type="text"
                 value={title}
                 onChange={(e) => onTitleChange(e.target.value)}
-                className="bg-transparent text-2xl sm:text-3xl lg:text-4xl font-bold tracking-wide text-yellow-200 outline-none border-b border-transparent focus:border-yellow-300/60 w-full"
+                className="bg-transparent text-xl sm:text-2xl lg:text-3xl font-bold text-yellow-200 outline-none border-b border-transparent focus:border-yellow-300/60 w-full"
+                style={{ fontFamily: "'Ribeye Marrow', sans-serif" }}
                 placeholder="Secret Santa Gift Exchange"
               />
-              <p className="text-sm sm:text-base text-white/75 mt-0.5">
-                Add everyone&apos;s name, customize their rubber duck, then spin the chalkboard wheel!
-              </p>
             </div>
           </div>
         </div>

@@ -137,7 +137,7 @@ export function buildExportSvgString(params: {
 
   // Title
   parts.push(`
-    <text x="${width / 2}" y="52" text-anchor="middle" fill="#fef08a" font-size="34" font-weight="bold" font-family="sans-serif">
+    <text x="${width / 2}" y="52" text-anchor="middle" fill="#fef08a" font-size="34" font-weight="bold" font-family="'Ribeye Marrow', sans-serif">
       ${escapeXml(title)}
     </text>
   `);

@@ -341,6 +341,7 @@ export function App() {
               </button>
               <h1
                 className="text-xl md:text-2xl font-bold text-yellow-200 truncate"
+                style={{ fontFamily: "'Ribeye Marrow', sans-serif" }}
               >
                 {state.title}
               </h1>
